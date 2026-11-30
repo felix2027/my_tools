@@ -31,12 +31,12 @@ proxy-providers:
   sub1:
     type: http
     url: " "
-    path: ./proxy_providers/sub1.yaml
+    path: ./proxy_provider/sub1.yaml
     interval: 86400
     proxy: DIRECT
     header:
       User-Agent:
-        - "clash-verge/v1.7.7"
+        - "clash.meta/1.19.20"
     exclude-filter: "(?i)剩余|流量|到期|官网|套餐|重置|群|失联|频道|网址"
     health-check:
       enable: true
@@ -49,12 +49,12 @@ proxy-providers:
   sub2:
     type: http
     url: " "
-    path: ./proxy_providers/sub2.yaml
+    path: ./proxy_provider/sub2.yaml
     interval: 86400
     proxy: DIRECT
     header:
       User-Agent:
-        - "clash-verge/v1.7.7"
+        - "clash.meta/1.19.20"
     exclude-filter: "(?i)剩余|流量|到期|官网|套餐|重置|群|失联|频道|网址"
     health-check:
       enable: true
@@ -67,12 +67,12 @@ proxy-providers:
   sub3:
     type: http
     url: "    "
-    path: ./proxy_providers/sub3.yaml
+    path: ./proxy_provider/sub3.yaml
     interval: 86400
     proxy: DIRECT
     header:
       User-Agent:
-        - "clash-verge/v1.7.7"
+        - "clash.meta/1.19.20"
     exclude-filter: "(?i)剩余|流量|到期|官网|套餐|重置|群|失联|频道|网址"
     health-check:
       enable: true
@@ -313,7 +313,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Lan.list"
-    path: ./rule_providers/Lan.list
+    path: ./rule_provider/Lan.list
     interval: 86400
     proxy: Proxies
 
@@ -322,7 +322,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/PrivateTracker.list"
-    path: ./rule_providers/PrivateTracker.list
+    path: ./rule_provider/PrivateTracker.list
     interval: 86400
     proxy: Proxies
 
@@ -331,7 +331,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/AdvertisingLite.list"
-    path: ./rule_providers/AdvertisingLite.list
+    path: ./rule_provider/AdvertisingLite.list
     interval: 86400
     proxy: Proxies
 
@@ -340,7 +340,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Hijacking.list"
-    path: ./rule_providers/Hijacking.list
+    path: ./rule_provider/Hijacking.list
     interval: 86400
     proxy: Proxies
 
@@ -349,7 +349,7 @@ rule-providers:
     behavior: domain
     format: yaml
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-deepmind.yaml"
-    path: ./rule_providers/GoogleDeepMind.yaml
+    path: ./rule_provider/GoogleDeepMind.yaml
     interval: 86400
     proxy: Proxies
 
@@ -358,7 +358,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/viewer12/OverseasAI.list"
-    path: ./rule_providers/OverseasAI.list
+    path: ./rule_provider/OverseasAI.list
     interval: 86400
     proxy: Proxies
 
@@ -367,7 +367,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Bahamut.list"
-    path: ./rule_providers/Bahamut.list
+    path: ./rule_provider/Bahamut.list
     interval: 86400
     proxy: Proxies
 
@@ -376,7 +376,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/BiliBili.list"
-    path: ./rule_providers/Bilibili.list
+    path: ./rule_provider/Bilibili.list
     interval: 86400
     proxy: Proxies
 
@@ -385,7 +385,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/ACL4SSR/SteamCN.list"
-    path: ./rule_providers/SteamCN.list
+    path: ./rule_provider/SteamCN.list
     interval: 86400
     proxy: Proxies
 
@@ -394,7 +394,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/ACL4SSR/GameDownload.list"
-    path: ./rule_providers/GameDownload.list
+    path: ./rule_provider/GameDownload.list
     interval: 86400
     proxy: Proxies
 
@@ -403,7 +403,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Clash/Game/GameDownloadCN/GameDownloadCN.list"
-    path: ./rule_providers/GameDownloadCN.list
+    path: ./rule_provider/GameDownloadCN.list
     interval: 86400
     proxy: Proxies
 
@@ -412,7 +412,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Game.list"
-    path: ./rule_providers/Game.list
+    path: ./rule_provider/Game.list
     interval: 86400
     proxy: Proxies
 
@@ -421,7 +421,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/OneDrive.list"
-    path: ./rule_providers/OneDrive.list
+    path: ./rule_provider/OneDrive.list
     interval: 86400
     proxy: Proxies
 
@@ -430,7 +430,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Microsoft.list"
-    path: ./rule_providers/Microsoft.list
+    path: ./rule_provider/Microsoft.list
     interval: 86400
     proxy: Proxies
 
@@ -439,7 +439,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Apple.list"
-    path: ./rule_providers/Apple.list
+    path: ./rule_provider/Apple.list
     interval: 86400
     proxy: Proxies
 
@@ -448,7 +448,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/GoogleFCM.list"
-    path: ./rule_providers/GoogleFCM.list
+    path: ./rule_provider/GoogleFCM.list
     interval: 86400
     proxy: Proxies
 
@@ -457,7 +457,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/ACL4SSR/Telegram.list"
-    path: ./rule_providers/Telegram.list
+    path: ./rule_provider/Telegram.list
     interval: 86400
     proxy: Proxies
 
@@ -466,7 +466,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/ACL4SSR/Clash/ProxyMedia.list"
-    path: ./rule_providers/ProxyMedia.list
+    path: ./rule_provider/ProxyMedia.list
     interval: 86400
     proxy: Proxies
 
@@ -475,7 +475,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Clash/Google/Google.list"
-    path: ./rule_providers/Google.list
+    path: ./rule_provider/Google.list
     interval: 86400
     proxy: Proxies
 
@@ -484,7 +484,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/ACL4SSR/Clash/ProxyGFWlist.list"
-    path: ./rule_providers/ProxyGFWlist.list
+    path: ./rule_provider/ProxyGFWlist.list
     interval: 86400
     proxy: Proxies
 
@@ -493,7 +493,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/Direct.list"
-    path: ./rule_providers/Direct.list
+    path: ./rule_provider/Direct.list
     interval: 86400
     proxy: Proxies
 
@@ -502,7 +502,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/GovCN.list"
-    path: ./rule_providers/GovCN.list
+    path: ./rule_provider/GovCN.list
     interval: 86400
     proxy: Proxies
 
@@ -511,7 +511,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/CloudCN.list"
-    path: ./rule_providers/CloudCN.list
+    path: ./rule_provider/CloudCN.list
     interval: 86400
     proxy: Proxies
 
@@ -520,7 +520,7 @@ rule-providers:
     behavior: classical
     format: text
     url: "https://raw.githubusercontent.com/felix2027/my_tools/main/config/Ruleset/blackmatrix7/ChinaMax.list"
-    path: ./rule_providers/ChinaMax.list
+    path: ./rule_provider/ChinaMax.list
     interval: 86400
     proxy: Proxies
 
